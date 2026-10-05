@@ -1,1 +1,0 @@
-[CrewDeck repository](https://github.com/CptSpaceDust/CrewDeck) · [Latest release](https://github.com/CptSpaceDust/CrewDeck/releases/latest) · [Report a bug](https://github.com/CptSpaceDust/CrewDeck/issues) · [Report a vulnerability privately](https://github.com/CptSpaceDust/CrewDeck/security/advisories/new)
